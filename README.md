@@ -1,6 +1,6 @@
 # KURIER Klima-Monitor
 
-Daten-Backend für den interaktiven KURIER Klima-Monitor auf kurier.at.
+Daten-Backend für den interaktiven [KURIER Klima-Monitor](https://kurier.at/chronik/oesterreich/klima-monitor/403205200) auf kurier.at.
 
 Das Repository bereitet Klima- und Wetterdaten von GeoSphere Austria für alle österreichischen Gemeinden auf und stellt sie als statische JSON-Dateien über GitHub Pages bereit.
 
